@@ -3408,3 +3408,59 @@
 [2026-11-22 04:05:11] Saved plant data: inaturalist-49202.json
 [2026-11-22 04:05:11] Processed 50 plants successfully, 0 skipped, 0 failures
 [2026-11-22 04:05:11] Batch job completed
+[2026-11-29 03:07:15] Batch job started (normal mode)
+[2026-11-29 03:07:15] Fetching taxa from API: taxon_id=47126&rank=species&place_id=97389&per_page=50
+[2026-11-29 03:07:16] Found 50 taxa (total available: 285046)
+[2026-11-29 03:07:16] Taxa search result: Successfully fetched 50 taxa
+[2026-11-29 03:08:21] Saved plant data: inaturalist-52821.json
+[2026-11-29 03:09:29] Saved plant data: inaturalist-47602.json
+[2026-11-29 03:10:36] Saved plant data: inaturalist-55745.json
+[2026-11-29 03:11:43] Saved plant data: inaturalist-51875.json
+[2026-11-29 03:12:49] Saved plant data: inaturalist-56061.json
+[2026-11-29 03:13:54] Saved plant data: inaturalist-76610.json
+[2026-11-29 03:14:56] Saved plant data: inaturalist-52764.json
+[2026-11-29 03:16:02] Saved plant data: inaturalist-55830.json
+[2026-11-29 03:17:09] Saved plant data: inaturalist-53178.json
+[2026-11-29 03:18:12] Saved plant data: inaturalist-47911.json
+[2026-11-29 03:19:19] Saved plant data: inaturalist-47726.json
+[2026-11-29 03:20:27] Saved plant data: inaturalist-52989.json
+[2026-11-29 03:21:34] Saved plant data: inaturalist-59029.json
+[2026-11-29 03:22:39] Saved plant data: inaturalist-60132.json
+[2026-11-29 03:23:45] Saved plant data: inaturalist-48599.json
+[2026-11-29 03:24:51] Saved plant data: inaturalist-52913.json
+[2026-11-29 03:25:56] Saved plant data: inaturalist-55882.json
+[2026-11-29 03:26:58] Saved plant data: inaturalist-52681.json
+[2026-11-29 03:28:02] Saved plant data: inaturalist-204321.json
+[2026-11-29 03:29:04] Saved plant data: inaturalist-564969.json
+[2026-11-29 03:30:07] Saved plant data: inaturalist-58732.json
+[2026-11-29 03:31:09] Saved plant data: inaturalist-48098.json
+[2026-11-29 03:32:19] Saved plant data: inaturalist-55851.json
+[2026-11-29 03:33:21] Saved plant data: inaturalist-50278.json
+[2026-11-29 03:34:22] Saved plant data: inaturalist-51884.json
+[2026-11-29 03:35:27] Saved plant data: inaturalist-47435.json
+[2026-11-29 03:36:32] Saved plant data: inaturalist-55563.json
+[2026-11-29 03:37:35] Saved plant data: inaturalist-55925.json
+[2026-11-29 03:38:39] Saved plant data: inaturalist-52856.json
+[2026-11-29 03:39:46] Saved plant data: inaturalist-56057.json
+[2026-11-29 03:40:50] Saved plant data: inaturalist-61321.json
+[2026-11-29 03:41:54] Saved plant data: inaturalist-54763.json
+[2026-11-29 03:42:58] Saved plant data: inaturalist-52391.json
+[2026-11-29 03:44:01] Saved plant data: inaturalist-47888.json
+[2026-11-29 03:45:03] Saved plant data: inaturalist-64237.json
+[2026-11-29 03:46:08] Saved plant data: inaturalist-56088.json
+[2026-11-29 03:47:12] Saved plant data: inaturalist-76907.json
+[2026-11-29 03:48:16] Saved plant data: inaturalist-56222.json
+[2026-11-29 03:49:21] Saved plant data: inaturalist-53059.json
+[2026-11-29 03:50:26] Saved plant data: inaturalist-56077.json
+[2026-11-29 03:51:31] Saved plant data: inaturalist-53021.json
+[2026-11-29 03:52:34] Saved plant data: inaturalist-54834.json
+[2026-11-29 03:53:38] Saved plant data: inaturalist-57278.json
+[2026-11-29 03:54:42] Saved plant data: inaturalist-55620.json
+[2026-11-29 03:55:46] Saved plant data: inaturalist-55757.json
+[2026-11-29 03:56:50] Saved plant data: inaturalist-78882.json
+[2026-11-29 03:57:55] Saved plant data: inaturalist-58961.json
+[2026-11-29 03:58:58] Saved plant data: inaturalist-49005.json
+[2026-11-29 04:00:01] Saved plant data: inaturalist-49399.json
+[2026-11-29 04:01:05] Saved plant data: inaturalist-49202.json
+[2026-11-29 04:01:05] Processed 50 plants successfully, 0 skipped, 0 failures
+[2026-11-29 04:01:05] Batch job completed
