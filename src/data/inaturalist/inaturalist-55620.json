@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T03:52:39.519891",
+  "scraped_at": "2026-12-13T03:58:53.373857",
   "scraper_version": "1.1.0",
   "source": "inaturalist",
   "plant_data": {
@@ -32,11 +32,11 @@
         "native garden"
       ]
     },
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70860715/medium.jpeg",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773458252/medium.jpg",
     "metadata": {
       "source": "inaturalist",
       "taxon_id": 55620,
-      "observations_count": 138788,
+      "observations_count": 138909,
       "rank": "species",
       "iconic_taxon_name": "Plantae"
     }

@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T03:36:09.815381",
+  "scraped_at": "2026-12-13T03:40:24.189452",
   "scraper_version": "1.1.0",
   "source": "inaturalist",
   "plant_data": {
@@ -49,7 +49,7 @@
     "metadata": {
       "source": "inaturalist",
       "taxon_id": 55925,
-      "observations_count": 161150,
+      "observations_count": 161391,
       "rank": "species",
       "iconic_taxon_name": "Plantae"
     }
